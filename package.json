@@ -11,8 +11,8 @@
     "deploy": "wrangler deploy"
   },
   "devDependencies": {
-    "eslint": "^10.12.0",
-    "vitest": "^5.0.5",
-    "wrangler": "^4.156.0"
+    "eslint": "^10.16.0",
+    "vitest": "^5.1.2",
+    "wrangler": "^4.169.0"
   }
 }
