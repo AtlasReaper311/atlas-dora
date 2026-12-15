@@ -23,6 +23,8 @@ jobs:
         with:
           node-version: '22'
           cache: npm
+      - name: Check the production publish gate
+        run: node --test test/publish-gate.check.js
       - name: Install
         run: npm ci
       - name: Lint
